@@ -1,0 +1,41 @@
+# Variables de entorno (credenciales)
+.env
+.env.*
+!.env.example
++
+
+# Dependencias
+node_modules/
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# WhatsApp Web.js
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Archivos subidos y temporales
+uploads/
+temp_uploads/
+
+# Logs
+*.log
+
+# Archivos de prueba grandes
+*.wav
+*.pdf
+test_*.xlsx
+
+# Sistema
+.DS_Store
+.texlive*/
+
+# IDE
+.idea/
+*.swp
+*.swo

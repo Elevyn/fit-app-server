@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Informe Diagnóstico</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0.5cm;
+            background-color: white;
+        }
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        header img {
+            width: 300px;
+        }
+        .titulo {
+            color: #8A2BE2;
+            font-size: 28px;
+            font-weight: bold;
+            margin: 20px 0 10px 0;
+        }
+        .texto {
+            font-size: 14px;
+            text-align: justify;
+            margin: 15px 0;
+            line-height: 1.6;
+        }
+        .highlight {
+            color: #8A2BE2;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        .bienvenida {
+            font-size: 24px;
+            text-align: center;
+            color: #8A2BE2;
+            font-weight: bold;
+            margin-top: 50px;
+        }
+        .page-break {
+            page-break-after: always;
+        }
+        /* ESTILOS DE TU INFORME ORIGINAL */
+        .box-titulo {
+            background-color: #483D8B;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 12px;
+            margin: 30px 0;
+            font-size: 20px;
+            font-weight: bold;
+            text-align: center;
+        }
+        .box-subtitulo {
+            background-color: #483D8B;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 10px;
+            margin: 30px 0 10px 0;
+            font-size: 22px;
+            font-weight: bold;
+            text-align: center;
+        }
+        .margin-note {
+            font-size: 12px;
+            color: #555;
+            text-align: justify;
+            margin-bottom: 20px;
+        }
+        .grafica {
+            width: 80%;
+            max-width: 800px;
+            display: block;
+            margin: 20px auto;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Portada -->
+<header>
+    <img src="static/Logo.png" alt="The Pulse Logo">
+</header>
+
+<div class="box-titulo">Informe diagnóstico</div>
+
+<!-- Sección de conclusión -->
+<div class="texto">
+    {{conclusion}}
+</div>
+
+<!-- Página de análisis de emociones -->
+<div class="margin-note page-break">
+    La IA aplicada al análisis de respuestas te permite comprender profundamente los factores que influyen en la satisfacción y compromiso de tu equipo.
+</div>
+<div class="box-subtitulo">Análisis de emociones</div>
+<img src="static/grafica_emociones.png" alt="Gráfica de Emociones" class="grafica">
+
+<!-- Página de nube de palabras -->
+<div class="margin-note">
+    Las emociones analizadas incluyen Sorpresa, Tristeza, Desprecio, Miedo, Ira, Asco y Alegría.
+</div>
+<div class="box-subtitulo">Análisis de Términos Generales</div>
+<img src="static/nube_palabras.png" alt="Nube de Palabras" class="grafica">
+
+<div class="margin-note">
+    El análisis de nubes de palabras revela percepciones organizacionales claves.
+</div>
+<!-- Salto de página -->
+<div class="page-break"></div>
+
+<!-- NUEVO BLOQUE -->
+<div class="box-subtitulo">Gráficos por pregunta de opción múltiple</div>
+{{graficos_pie}}
+<div class="margin-note">
+    La distribución de respuestas en esta gráfica de tarta permite identificar patrones claros de preferencia y comportamiento en el equipo.
+</div>
+<!-- Salto de página -->
+<div class="page-break"></div>
+
+<!-- NUEVO BLOQUE -->
+<div class="box-subtitulo">Gráficos por pregunta de rango</div>
+{{graficos_rating}}
+
+<div class="margin-note">
+    Las respuestas en escala de 0 a 10 permite detectar tendencias y valorar la intensidad de percepciones.
+</div>
+
+<!-- Salto de página -->
+<div class="page-break"></div>
+
+<div class="box-titulo">¿Qué es The Pulse?</div>
+
+<div class="texto">
+    <a href="#" class="highlight">THE PULSE</a> es una solución digital basada en Inteligencia Artificial (IA) y Procesamiento de Lenguaje Natural (PLN) que permite hacer análisis más detallados, profundos y precisos que cualquier solución habitual de diagnósticos (Google Forms, Microsoft Forms, Typeform, etc.).
+</div>
+
+<div class="texto">
+    Su mayor <span class="highlight">fortaleza</span> es que efectúa <span class="highlight">diagnósticos de sentimientos y emociones</span>, lo que la convierte en una herramienta extremadamente potente y útil para multitud de usos, tales como: clima organizacional, satisfacción de usuarios con productos, procesos y servicios, satisfacción de empleados con sus compañeros, satisfacción de colaboradores en el desempeño y gestión en proyectos, ... ¡las posibilidades son innumerables!
+</div>
+
+<div class="texto">
+    Además de lo anterior es tremendamente sencillo de utilizar, dado que con unas pocas preguntas abiertas que los usuarios pueden responder de forma sencilla y rápida se obtienen resultados más rápidos, amplios y potentes que con cualquier herramienta convencional.
+</div>
+<!-- Salto de página -->
+<div class="page-break"></div>
+
+
+<!-- Sección de Bibliografía -->
+<div class="box-titulo">Bibliografía</div>
+
+<div class="texto">
+    Si estás interesado en profundizar en el apasionante mundo de las emociones por aquí te dejamos alguna referencias para que puedas avanzar. Y si necesitas que te apoyemos no dudes en contactarnos a través de nuestro sitio web o en el correo <a href="mailto:hola@the-pulse.co" class="highlight">hola@the-pulse.co</a>.
+</div>
+
+<div class="texto">
+    Barrett, L. F. (2006). <em>Solving the Emotion Paradox: Categorization and the Experience of Emotion</em>. Personality and Social Psychology Review, 10(1), 20–46.<br>
+    Barrett, L. F. (2017). <em>How Emotions Are Made: The Secret Life of the Brain</em>. Houghton Mifflin Harcourt.<br>
+    Ekman, P. (1992). <em>An argument for basic emotions</em>. Cognition & Emotion, 6(3-4), 169–200.<br>
+    Ekman, P. (1999). <em>Facial expressions</em>. En T. Dalgleish & M. Power (Eds.), <em>Handbook of Cognition and Emotion</em> (pp. 301–320). Wiley.<br>
+    Ekman, P., & Friesen, W. V. (1971). <em>Constants across cultures in the face and emotion</em>. Journal of Personality and Social Psychology, 17(2), 124–129.<br>
+    Mohammad, S. M. & Turney, P. D. (2013). <em>Crowdsourcing a Word-Emotion Association Lexicon</em>. Computational Intelligence, 29(3), 436–465. (Lexicones como NRC Emotion Lexicon).<br>
+    Panksepp, J. (1998). <em>Affective Neuroscience: The Foundations of Human and Animal Emotions</em>. Oxford University Press.<br>
+    Scherer, K. R. (2005). <em>What are emotions? And how can they be measured?</em>. Social Science Information, 44(4), 695–729.
+</div>
+
+<div class="bienvenida">¡Gracias por utilizar The Pulse!</div>
+
+
+</body>
+</html>

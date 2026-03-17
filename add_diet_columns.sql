@@ -1,0 +1,7 @@
+-- Agregar columnas faltantes a la tabla diets
+ALTER TABLE diets 
+ADD COLUMN IF NOT EXISTS observaciones TEXT,
+ADD COLUMN IF NOT EXISTS total_kcal INT DEFAULT 2200,
+ADD COLUMN IF NOT EXISTS total_protein INT DEFAULT 165,
+ADD COLUMN IF NOT EXISTS total_carbs INT DEFAULT 220,
+ADD COLUMN IF NOT EXISTS total_fat INT DEFAULT 73;
